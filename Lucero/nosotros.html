@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sobre Nosotros - Ositos LU</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #fff0f6, #ffe3ec);
+      color: #333;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 960px;
+      margin: 40px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.8rem;
+      color: #ff5ca2;
+      margin-bottom: 20px;
+    }
+
+    .content {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      text-align: justify;
+      color: #444;
+    }
+
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+      margin-top: 30px;
+    }
+
+    .images img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+      transition: transform 0.3s ease;
+    }
+
+    .images img:hover {
+      transform: scale(1.05);
+    }
+
+    h2 {
+      text-align: center;
+      color: #d94387;
+      margin-top: 50px;
+      font-size: 2rem;
+    }
+
+    video {
+      width: 100%;
+      max-width: 720px;
+      display: block;
+      margin: 30px auto 10px auto;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    .back {
+      display: block;
+      width: fit-content;
+      margin: 40px auto 0 auto;
+      padding: 12px 24px;
+      text-align: center;
+      background-color: #ff69b4;
+      color: #fff;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: background-color 0.3s;
+    }
+
+    .back:hover {
+      background-color: #d94c98;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Sobre Nosotros</h1>
+    <div class="content">
+      <p>
+        En Ositos LU, nuestra misión es llevar alegría y diversión a cada rincón de Marcona. Somos un equipo de profesionales dedicados a crear experiencias inolvidables para los niños y sus familias.
+      </p>
+      <p>
+        Con más de 3 años de experiencia en shows infantiles, participamos en cumpleaños, eventos y celebraciones especiales, ofreciendo animaciones personalizadas y espectáculos llenos de color y energía.
+      </p>
+      <p>
+        Nuestro compromiso es la calidad y la creatividad, logrando que cada presentación sea única y adaptada a las necesidades de nuestros clientes.
+      </p>
+    </div>
+
+    <div class="images">
+      <img src="oso.jpg" alt="Oso animador" />
+      <img src="osos.jpg" alt="Grupo Ositos LU" />
+    </div>
+
+    <h2>Nuestro trabajo en acción</h2>
+    <video controls>
+      <source src="videolu.MP4" type="video/mp4" />
+      Tu navegador no admite la reproducción de video.
+    </video>
+
+    <a href="index.html" class="back">← Volver al Inicio</a>
+  </div>
+</body>
+</html>

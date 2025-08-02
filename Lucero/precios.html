@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Precios - Ositos LU</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #fff0f5;
+      margin: 0;
+      padding: 30px;
+      text-align: center;
+    }
+
+    h1 {
+      color: #ff5ca2;
+      margin-bottom: 40px;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+    a.back {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 12px 24px;
+      background-color: #ff5ca2;
+      color: white;
+      border-radius: 10px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a.back:hover {
+      background-color: #d94387;
+    }
+  </style>
+</head>
+<body>
+  <h1>Lista de Precios</h1>
+
+  <div class="galeria">
+    <img src="precio1.jpg" alt="Precio 1">
+    <img src="precio2.jpg" alt="Precio 2">
+    <img src="precio3.jpg" alt="Precio 3">
+    <img src="precio4.jpg" alt="Precio 4">
+  </div>
+
+  <a class="back" href="index.html">← Volver al Inicio</a>
+</body>
+</html>
